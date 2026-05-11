@@ -1,0 +1,9 @@
+get data
+connect data to index 
+/users on this show all the data
+dynamic path parameters /users/:id means id can be anything no or else
+we store it in another by req.params.id
+on /users/1 show the data of id 1
+/users/create create user 
+/users/update update data of user using patch
+/users/delete delete the user
